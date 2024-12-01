@@ -240,9 +240,6 @@
     document.getElementById("currentYear").textContent = new Date().getFullYear();
 </script>
 
-
-    
-
 <script src="aparecer.js"></script>
 <script src="validador.js"></script>
 </body>
