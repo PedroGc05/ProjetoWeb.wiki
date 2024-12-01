@@ -129,7 +129,6 @@
     </footer>
 
     <script>
-        // Atualiza o ano automaticamente
         document.getElementById("currentYear").textContent = new Date().getFullYear();
     </script>
 
