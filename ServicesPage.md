@@ -79,7 +79,7 @@
                 </div>
             </article>
         </section>
-    </div> <!-- Fechamento correto da div container -->
+    </div> 
 
     <div class="scroll-suave">
         <a href="#" id="goToUp">Voltar ao topo</a>
@@ -101,7 +101,6 @@
     </footer>
 
     <script>
-        // Atualiza o ano automaticamente
         document.getElementById("currentYear").textContent = new Date().getFullYear();
     </script>
 
